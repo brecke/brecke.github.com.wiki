@@ -1,3 +1,5 @@
+![small](https://user-images.githubusercontent.com/19879/73089391-0964af80-3ece-11ea-81bf-df13dfe54064.jpg)
+
 # Miguel Laginha
 Open source developer
 @brecke
