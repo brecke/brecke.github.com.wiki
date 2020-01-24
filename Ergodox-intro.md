@@ -6,7 +6,7 @@ Open source developer
 
 @brecke
 
-1. Who are you, and what do you do? What do you like to do outside of work?
+## Who are you, and what do you do? What do you like to do outside of work?
 
 - tesla notes
 - mac mini
@@ -16,10 +16,10 @@ Open source developer
 - notebook & pencil
 
 
-2. What hardware do you use?
+## What hardware do you use?
 
-3. And what software?
+## And what software?
 
-4. What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
+## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
 
-5. What would be your dream setup?
+## What would be your dream setup?
