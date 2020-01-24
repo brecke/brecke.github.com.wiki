@@ -1,9 +1,8 @@
 # Miguel Laginha
 Open source developer
+@brecke
 
-## Who are you, and what do you do?
-
-## What hardware do you use?
+1. Who are you, and what do you do? What do you like to do outside of work?
 
 - tesla notes
 - mac mini
@@ -12,9 +11,11 @@ Open source developer
 - furna desk
 - notebook & pencil
 
-## And what software?
 
-## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
+2. What hardware do you use?
 
-## What would be your dream setup?
+3. And what software?
 
+4. What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
+
+5. What would be your dream setup?
