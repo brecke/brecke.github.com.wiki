@@ -5,6 +5,13 @@ Open source developer
 
 ## What hardware do you use?
 
+- tesla notes
+- mac mini
+- sony headphones
+- logitec trackball
+- furna desk
+- notebook & pencil
+
 ## And what software?
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
