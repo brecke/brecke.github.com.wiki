@@ -14,15 +14,13 @@ Outside of work, I like to read non-fiction books (mostly behavioural economics 
 
 ## What hardware do you use?
 
-- tesla amazing notes
-- mac mini
-- sony headphones
-- logitec trackball
-- furna desk
-- fleximount
-- dell 34"
-- Apple trackpad
-- notebook & pencil
+I do most of my work on a mac mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I would have bought a MacBook Pro but they keyboard's reputation precedes it (until recently, that is). The mac mini is a very powerful machine and suits my kind of work very well.
+
+I type on a black Ergodox (glow version) with an Apple trackpad in between the two splits and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) I bought recently. I have tried several vertical mouses and this is by far the best regarding wrist pain and overall ergonomics.
+
+On the desk, I use a [Fleximount monitor arm]() to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
+
+I listen to music all day while I work either from [Soma FM]() or [brainFM](), some of it on my [Sony MDR-ZX770BN Wireless Noise-Canceling Headphones](). I also make extensive use of a notebook and I have plenty of [Tesla amazing magnetic notes]() on the wall.
 
 ## And what software?
 
