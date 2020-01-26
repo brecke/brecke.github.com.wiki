@@ -16,9 +16,9 @@ Outside of work, I like to read non-fiction books (mostly behavioural economics 
 
 ## What hardware do you use?
 
-I do most of my work on a mac mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I would have bought a MacBook Pro but they keyboard's reputation precedes it (until recently, that is). The mac mini is a very powerful machine and suits my kind of work very well.
+I do most of my work on a Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I would have bought a MacBook Pro but they keyboard's reputation precedes it (until recently, that is). The Mac Mini is a very powerful machine and suits my kind of work very well.
 
-I type on a black Ergodox (glow version) with an Apple trackpad in between the two splits and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) I bought recently. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to) and overall ergonomics.
+I type on a black Ergodox (glow version) with an Apple trackpad in between the two splits and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) I bought recently. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to) and overall ergonomics. I seat on a very unnoticeable chair which is neither bad nor extremely good.
 
 On the desk, I use a [Fleximount monitor arm]() to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
 
@@ -38,6 +38,14 @@ My keyboard setup is still a work in progress. I have tried to adapt it to my ki
 
 Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
 
-I'm still using the Cherry Brown ones, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently their actuation force (62g) is way too high for my fingers/hands. If I ever buy another Ergodox I'll probably go for a linear key switch such as the silent red or the Kailh silver.
+I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently their actuation force (62g) is way too high for my fingers/hands. If I ever buy another Ergodox I'll probably go for a linear key switch such as the silent red or the Kailh silver.
+
+Something else I've found is that it's more comfortable for me to type with the keyboard not so close to my body. I now push it a bit further to the desk which forces me to deliberately reach it with my arms and place my elbows towards it. For some reason, this position is less prone to feeling pain on the back of my hands.
 
 ## What would be your dream setup?
+
+I can't say I'm far from it. Although I like my monitor very much, I always feel envy of those 3 monitor setups you get to see in movies. Not sure that actually works well in real life! is there such thing as too much screen real estate?
+
+I also dream of acquiring a kneeling chair.
+
+I also dream of having cats that do not jump onto the desk for cuddling. I feel like no standing desk will ever be robust enough for cat landings, but I'll let the world prove me wrong.
