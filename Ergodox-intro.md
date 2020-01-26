@@ -10,7 +10,7 @@ www.miguellaginha.com
 
 ## Who are you, and what do you do? What do you like to do outside of work?
 
-My name is Miguel Laginha and I'm a software engineer based in Brighton, UK. I'm originally from Coimbra, Portugal, where I spent most of my life and plan to go back someday. I currently work remotely for [Apereo](), a US-based open-source foundation focused on Edtech, specifically on the Open Academic Environment (OAE). In previous jobs I have worked on transportation open data and open science research publishing.
+My name is Miguel Laginha and I'm a generalist software engineer based in Brighton, UK. I'm originally from Coimbra, Portugal, where I spent most of my life and plan to go back someday. I currently work remotely as tech lead for [Apereo](), a US-based open-source foundation focused on Edtech, specifically on the Open Academic Environment (OAE). In previous jobs I have worked on transportation open data and open science research publishing.
 
 Outside of work, I like to read non-fiction books (mostly behavioural economics and self-improvement) as well as spend time relaxing mounting legos (I'm especially fond of medieval castles from the 80s and the 90s and star wars spaceships). I also enjoy watching TV quite a bit. That includes popular tv shows and movies and English football.
 
@@ -33,5 +33,11 @@ For programming, I either use tmux+nvim or [VSCode]() with vim bindings. Also, I
 Other apps include [Tweetbot](), [Reeder](), [Divvy]() and [Amphetamine]().
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
+
+My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. The same applies to languages because it's probably 50-50 English and Portuguese, which makes it hard to settle on a specific layout (PT has a lot of accents like ´`~^). However, I am a [maximizer](https://www.youtube.com/watch?v=9FshTCGZy-A) and a perfectionist and therefore I'll keep making some changes for sure.  I'm using QUERTY layout but I keep dreaming of trying out Colemak one day.
+
+Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
+
+I'm still using the Cherry Brown ones, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently their actuation force (62g) is way too high for my fingers/hands. If I ever buy another Ergodox I'll probably go for a linear key switch such as the silent red or the Kailh silver.
 
 ## What would be your dream setup?
