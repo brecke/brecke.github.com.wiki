@@ -18,7 +18,7 @@ Outside of work, I like to read non-fiction books (mostly behavioural economics 
 
 I do most of my work on a Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I would have bought a MacBook Pro but they keyboard's reputation precedes it (until recently, that is). The Mac Mini is a very powerful machine and suits my kind of work very well.
 
-I type on a black Ergodox (glow version) with an Apple trackpad in between the two splits and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) I bought recently. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to) and overall ergonomics. I seat on a very unnoticeable chair which is neither bad nor extremely good.
+I type on a black Ergodox (glow version) with an Apple trackpad in between the two halves and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) I bought recently. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to) and overall ergonomics. I seat on a very unremarkable chair which is neither bad nor extremely good.
 
 On the desk, I use a [Fleximount monitor arm]() to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
 
@@ -44,4 +44,6 @@ Something else I've found is that it's more comfortable for me to type with plen
 
 ## What would be your dream setup?
 
-I can't say I'm far from it. Although I like my monitor very much, I always feel envy of those 3 side-by-side monitor setups you get to see in movies. I'm not sure that actually works well in real life, looks like too much screen real estate for a confessed unitasker such as myself. In what comes to ergonomics, I intend to buy a kneeling chair as it helps me keep a good posture.
+I can't say I'm far from it. Although I like my monitor very much, I always feel envy of those 3 side-by-side monitor setups you get to see in movies. I'm not sure that actually works well in real life, looks like too much screen real estate for a confessed unitasker such as myself.
+
+In what comes to ergonomics, I intend to buy a kneeling chair in the near future as it helps me keep a good posture. I also keep dreaming of one of those expensive [Aeron Chairs](https://www.hermanmiller.com/products/seating/office-chairs/aeron-chairs/) everyone seems to swear by, but it will take some courage on my part :)
