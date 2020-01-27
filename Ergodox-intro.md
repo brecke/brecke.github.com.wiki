@@ -38,12 +38,10 @@ My keyboard setup is still a work in progress. I have tried to adapt it to my ki
 
 Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
 
-I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my fingers/hands. If I ever buy another Ergodox I'll probably go for a linear key switch such as the silent red or the Kailh silver.
+I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I ever buy another Ergodox I'll probably go for a lighter and smoother linear key switch such as the silent red or the Kailh silver.
 
-Something else I've found is that it's more comfortable for me to type with the keyboard not so close to my body. I now push it a bit further to the desk which forces me to deliberately reach it with my arms and place my elbows towards it. For some reason, this position is less prone to feeling pain on the back of my hands.
+Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately reach it with elbows rested. For some reason, this position is less prone to feeling pain on the back of my hands.
 
 ## What would be your dream setup?
 
-I can't say I'm far from it. Although I like my monitor very much, I always feel envy of those 3 monitor setups you get to see in movies. However, I'm not sure that actually works well in real life, looks like too much screen real estate for a unitasker such as myself. In what comes to ergonomics, I intend to buy a kneeling chair as it helps me keep a good posture.
-
-Since we're dreaming, I also dream of having cats that do not jump onto the desk for cuddling. I feel like no standing desk will ever be robust enough for cat landings, but I'll let the world prove me wrong.
+I can't say I'm far from it. Although I like my monitor very much, I always feel envy of those 3 side-by-side monitor setups you get to see in movies. I'm not sure that actually works well in real life, looks like too much screen real estate for a confessed unitasker such as myself. In what comes to ergonomics, I intend to buy a kneeling chair as it helps me keep a good posture.
