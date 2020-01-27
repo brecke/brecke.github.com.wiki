@@ -16,9 +16,7 @@ Outside of work, I like to read non-fiction books (mostly behavioural economics 
 
 ## What hardware do you use?
 
-I do most of my work on a Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I would have bought a MacBook Pro but they keyboard's reputation precedes it (until recently, that is). The Mac Mini is a very powerful machine and suits my kind of work very well.
-
-I type on a black Ergodox (glow version) with an Apple trackpad in between the two halves and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) I bought recently. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to) and overall ergonomics. I seat on a very unremarkable chair which is neither bad nor extremely good.
+I do most of my work on a new-generation Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I type on a black glow Ergodox with an Apple trackpad in between the two halves and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) on the side. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to). I seat on a somewhat unremarkable chair which is neither bad nor very good.
 
 On the desk, I use a [Fleximount monitor arm](https://www.fleximounts.com/shop/monitor-mounts/d7-serious-gas-spring-desk-mount-for-10-30/) to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
 
@@ -34,13 +32,13 @@ Other apps include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
 
-My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. The same applies to languages because it's probably 50-50 English and Portuguese, which makes it hard to settle on a specific layout (PT has a lot of accents like ´`~^). However, I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and a perfectionist and therefore I'll keep making some changes for sure.  I'm using QUERTY layout but I keep dreaming of trying out Colemak one day.
+My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit in order to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
-Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
+Regarding keycaps, I have the default printed glow ones from Ergodox-ez. Recently I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
 
-I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I ever buy another Ergodox I'll probably go for a lighter and smoother linear key switch such as the silent red or the Kailh silver.
+I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried [Zilents V2](https://zealpc.net/collections/switches/products/zilents) and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I were to buy another Ergodox I'd probably go for a lighter and smoother linear key switch such as the Cherry silent reds or the Kailh silver ones.
 
-Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately reach it with elbows rested. For some reason, this position is less prone to feeling pain on the back of my hands.
+Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to feeling pain on the back of my hands.
 
 ## What would be your dream setup?
 
