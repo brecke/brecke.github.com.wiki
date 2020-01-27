@@ -22,7 +22,7 @@ I type on a black Ergodox (glow version) with an Apple trackpad in between the t
 
 On the desk, I use a [Fleximount monitor arm]() to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
 
-I listen to music all day while I work either from [Soma FM]() or [brainFM](), some of it on my [Sony MDR-ZX770BN Wireless Noise-Canceling Headphones](). I also make extensive use of a notebook and I have plenty of [Tesla amazing magnetic notes]() on the wall.
+I listen to music all day while I work either from [Soma FM]() or [brainFM](), some of it on my [Sony MDR-ZX770BN Headphones](). I also make extensive use of a notebook and I have plenty of [Tesla amazing magnetic notes]() on the wall.
 
 ## And what software?
 
@@ -36,7 +36,7 @@ Other apps include [Tweetbot](), [Reeder](), [Divvy](), [GitUp]() and [Amphetami
 
 My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. The same applies to languages because it's probably 50-50 English and Portuguese, which makes it hard to settle on a specific layout (PT has a lot of accents like ´`~^). However, I am a [maximizer](https://www.youtube.com/watch?v=9FshTCGZy-A) and a perfectionist and therefore I'll keep making some changes for sure.  I'm using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
-Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
+Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
 
 I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried Zilents V2 and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I ever buy another Ergodox I'll probably go for a lighter and smoother linear key switch such as the silent red or the Kailh silver.
 
