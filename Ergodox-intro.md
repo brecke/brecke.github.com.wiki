@@ -2,11 +2,11 @@
 
 # Miguel Laginha
 
-Open source developer
+Job title: Open source full stack developer
 
-@brecke
+Twitter handle: @brecke
 
-www.miguellaginha.com
+Homepage: www.miguellaginha.com
 
 ## Who are you, and what do you do? What do you like to do outside of work?
 
