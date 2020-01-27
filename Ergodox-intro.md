@@ -26,9 +26,9 @@ I listen to music all day while I work either from [Soma FM]() or [brainFM](), s
 
 ## And what software?
 
-[Firefox]() is my default browser, mostly because I'm very aware of online privacy and the Open Web. All my connected devices are connected to [ProtonVPN]() 24x7 and I've been a [ProtonMail]() user for a couple of years now. I use [Alfred]() for pretty much everything, [Pinboard]() for bookmarks and [Myki]() for passwords and 2FA.
+[Firefox]() is my default browser, mostly because I'm very aware of online privacy and supporter of the Open Web. All my connected devices are connected to [ProtonVPN]() 24x7 and I've been a [ProtonMail]() user for a couple of years now. All my backups are on [Spideroak One](). I use [Alfred]() for pretty much everything, [Pinboard]() for bookmarks and [Myki]() for passwords and 2FA.
 
-For programming, I either use tmux+nvim or [VSCode]() with vim bindings. Also, I use the [material Gruvbox]() theme wherever I can because I'm quite obsessed with appearance consistency.
+For programming, I either use tmux+nvim on [Alacritty]() or [VSCode]() with vim bindings. Also, I use the [material Gruvbox]() theme wherever I can because I'm quite obsessed with appearance consistency.
 
 Other apps include [Tweetbot](), [Reeder](), [Divvy](), [GitUp]() and [Amphetamine]().
 
