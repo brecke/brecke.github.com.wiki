@@ -34,7 +34,7 @@ Other apps include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
 
-My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. The same applies to languages because it's probably 50-50 English and Portuguese, which makes it hard to settle on a specific layout (PT has a lot of accents like ´`~^). However, I am a [maximizer](https://www.youtube.com/watch?v=9FshTCGZy-A) and a perfectionist and therefore I'll keep making some changes for sure.  I'm using QUERTY layout but I keep dreaming of trying out Colemak one day.
+My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. The same applies to languages because it's probably 50-50 English and Portuguese, which makes it hard to settle on a specific layout (PT has a lot of accents like ´`~^). However, I am a [maximizer](https://www.youtube.com/watch?v=VO6XEQIsCoM) and a perfectionist and therefore I'll keep making some changes for sure.  I'm using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
 Regarding keycaps, I have the printed glow ones from Ergodox by default. I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
 
