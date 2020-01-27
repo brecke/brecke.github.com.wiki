@@ -44,8 +44,6 @@ Something else I've found is that it's more comfortable for me to type with plen
 
 ## What would be your dream setup?
 
-I can't say I'm far from it. 
-
 Although I like my monitor very much, I always feel envy of those 3 side-by-side monitor setups you get to see in movies. I'm not sure that actually works well in real life, looks like too much screen real estate for a confessed unitasker such as myself. Speaking of envy, I keep seeing a lot of nice pictures of [Clark Kables](https://clarkkable.com/?product=the-curled-one) so I might eventually get one myself.
 
-In what comes to ergonomics, I intend to buy a kneeling chair in the near future as it helps me keep a good posture. I also keep dreaming of one of those expensive [Aeron Chairs](https://www.hermanmiller.com/products/seating/office-chairs/aeron-chairs/) everyone seems to swear by, but it will take some courage on my part :)
+In what comes to ergonomics, I intend to buy a kneeling chair in the near future as it helps me to keep a good posture. Not sure my cats would approve though, as they love sleeping on my lap throughout the day :)
