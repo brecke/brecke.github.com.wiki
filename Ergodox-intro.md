@@ -1,4 +1,5 @@
-![small](https://user-images.githubusercontent.com/19879/73089391-0964af80-3ece-11ea-81bf-df13dfe54064.jpg)
+![IMG_7213](https://user-images.githubusercontent.com/19879/73251574-1d9bfb80-41b1-11ea-8de3-b8e820350edd.jpg)
+
 
 # Miguel Laginha
 
