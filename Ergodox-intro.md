@@ -13,21 +13,21 @@ Homepage: www.miguellaginha.com
 
 My name is Miguel Laginha and I'm a generalist software engineer based in Brighton, UK. I'm originally from Coimbra, Portugal, where I spent most of my life and plan to go back someday. I currently work remotely as tech lead for [Apereo](https://www.apereo.org/), a US-based open-source foundation focused on Edtech, specifically on the Open Academic Environment (OAE). In previous jobs, I have worked on transportation open data and open science research publishing.
 
-Outside of work, I like to read non-fiction books (mostly behavioural economics and self-improvement) as well as spend time relaxing assembling legos (I'm especially fond of medieval castles from the 80s and the 90s and star wars spaceships). I also enjoy watching TV quite a bit. That includes popular tv shows and movies and English football.
+Outside of work, I like to read non-fiction books (mostly behavioural economics and self-improvement) as well as spend time relaxing assembling Legos (I'm especially fond of medieval castles from the 80s and the 90s and Star Wars spaceships). I also enjoy watching TV quite a bit. That includes popular tv shows, movies and English football.
 
 ## What hardware do you use?
 
-I do most of my work on a new-generation Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I type on a black glow Ergodox with an Apple trackpad in between the two halves and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) on the side. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to). I seat on a somewhat unremarkable chair which is neither bad nor very good.
+I do most of my work on a new-generation Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I type on a black glow Ergodox with an Apple trackpad in between the two halves and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) on the side. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to that). I seat on a somewhat unremarkable chair which is neither bad nor very good.
 
 On the desk, I use a [Fleximount monitor arm](https://www.fleximounts.com/shop/monitor-mounts/d7-serious-gas-spring-desk-mount-for-10-30/) to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
 
-I listen to music all day while I work either from [Soma FM](https://somafm.com/) or [brainFM](https://www.brain.fm/), some of it on my [Sony MDR-ZX770BN Headphones](https://www.sony.com/electronics/headband-headphones/mdr-zx770bn). I also make extensive use of a notebook and I have plenty of [Tesla amazing magnetic notes](https://teslaamazing.com/en/) on the wall.
+I listen to music all day while I work, either from [Soma FM](https://somafm.com/) or [brainFM](https://www.brain.fm/), some of it on my [Sony MDR-ZX770BN Headphones](https://www.sony.com/electronics/headband-headphones/mdr-zx770bn). I also make extensive use of a notebook and I have plenty of [Tesla amazing magnetic notes](https://teslaamazing.com/en/) on the wall.
 
 ## And what software?
 
-[Firefox](https://www.mozilla.org/en-GB/firefox/new/?redirect_source=firefox-com) is my default browser, mostly because I'm very aware of online privacy and supporter of the Open Web. All my connected devices are connected to [ProtonVPN](https://protonvpn.com) 24x7 and I've been a [ProtonMail](https://protonmail.com) user for a couple of years now. All my backups are on [Spideroak One](https://spideroak.com/one/). I use [Alfred](https://www.alfredapp.com/) for pretty much everything, [Pinboard](https://pinboard.in/) for bookmarks and [Myki](https://myki.com/) for passwords and 2FA.
+[Firefox](https://www.mozilla.org/en-GB/firefox/new/?redirect_source=firefox-com) is my default browser, mostly because I'm very aware of online privacy and a supporter of the Open Web. All my connected devices are connected to [ProtonVPN](https://protonvpn.com) 24x7 and I've been a [ProtonMail](https://protonmail.com) user for a couple of years now. All my backups are on [Spideroak One](https://spideroak.com/one/). I use [Alfred](https://www.alfredapp.com/) for pretty much everything, [Pinboard](https://pinboard.in/) for bookmarks and [Myki](https://myki.com/) for passwords and 2FA.
 
-For programming, I either use tmux+nvim on [Alacritty](https://github.com/alacritty/alacritty) or VSCode with vim bindings. Also, I use the [material Gruvbox](https://github.com/gruvbox-material/vim) theme wherever I can because I'm quite obsessed with appearance consistency.
+For programming, I either use tmux+nvim on [Alacritty](https://github.com/alacritty/alacritty) or VSCode with vim bindings. I use the [material Gruvbox](https://github.com/gruvbox-material/vim) theme wherever I can because I'm quite obsessed with appearance consistency.
 
 Other apps include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
@@ -39,10 +39,10 @@ Regarding keycaps, I have the default printed glow ones from Ergodox-ez. Recentl
 
 I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried [Zilents V2](https://zealpc.net/collections/switches/products/zilents) and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I were to buy another Ergodox I'd probably go for a lighter and smoother linear key switch such as the Cherry silent reds or the Kailh silver ones.
 
-Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to feeling pain on the back of my hands.
+Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to causing pain on the back of my hands.
 
 ## What would be your dream setup?
 
-Although I like my monitor very much, I always feel envy of those 3 side-by-side monitor setups you get to see in movies. I'm not sure that actually works well in real life, looks like too much screen real estate for a confessed unitasker such as myself. Speaking of envy, I keep seeing a lot of nice pictures of [Clark Kables](https://clarkkable.com/?product=the-curled-one) so I might eventually get one myself.
+Although I like my monitor very much, I'm always envious of those 3 side-by-side monitor setups you see in movies. However, I'm not sure that actually works well in real life, it looks like too much screen real estate for a confessed unitasker such as myself. Speaking of envy, I keep seeing a lot of nice pictures of [Clark Kables](https://clarkkable.com/?product=the-curled-one) so I might eventually get one myself.
 
 In what comes to ergonomics, I intend to buy a kneeling chair in the near future as it helps me to keep a good posture. Not sure my cats would approve though, as they love sleeping on my lap throughout the day :)
