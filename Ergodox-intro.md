@@ -33,6 +33,8 @@ Other apps I appreciate include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
 
+![IMG_9832](https://user-images.githubusercontent.com/19879/73444230-13643380-4350-11ea-8580-b6a0c8ceda87.jpg)
+
 My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
 Regarding keycaps, I have the default printed glow ones from Ergodox-ez. Recently I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
@@ -40,6 +42,9 @@ Regarding keycaps, I have the default printed glow ones from Ergodox-ez. Recentl
 I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried [Zilents V2](https://zealpc.net/collections/switches/products/zilents) and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I were to buy another Ergodox I'd probably go for a lighter and smoother linear key switch such as the Cherry silent reds or the Kailh silver ones.
 
 Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to causing pain on the back of my hands.
+
+![IMG_9820](https://user-images.githubusercontent.com/19879/73444266-2a0a8a80-4350-11ea-8387-af01f026c0c0.jpg)
+
 
 ## What would be your dream setup?
 
