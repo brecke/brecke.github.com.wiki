@@ -43,7 +43,8 @@ I'm still using the Cherry Brown key switches, even though I think they're a bit
 
 Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to causing pain on the back of my hands.
 
-![IMG_9820](https://user-images.githubusercontent.com/19879/73444266-2a0a8a80-4350-11ea-8387-af01f026c0c0.jpg)
+![IMG_9836](https://user-images.githubusercontent.com/19879/73444989-a782ca80-4351-11ea-9e45-63c16d8b5a30.jpg)
+
 
 
 ## What would be your dream setup?
