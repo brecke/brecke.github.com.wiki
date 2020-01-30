@@ -33,7 +33,7 @@ Other apps I appreciate include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
 
-![IMG_9832](https://user-images.githubusercontent.com/19879/73444230-13643380-4350-11ea-8580-b6a0c8ceda87.jpg)
+
 
 My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
@@ -43,7 +43,9 @@ I'm still using the Cherry Brown key switches, even though I think they're a bit
 
 Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to causing pain on the back of my hands.
 
-![IMG_9836](https://user-images.githubusercontent.com/19879/73444989-a782ca80-4351-11ea-9e45-63c16d8b5a30.jpg)
+![IMG_9842](https://user-images.githubusercontent.com/19879/73447059-ddc24900-4355-11ea-863e-f827a03ac2ca.jpg)
+![IMG_9844](https://user-images.githubusercontent.com/19879/73447061-ddc24900-4355-11ea-887d-ff31e4af61dd.jpg)
+
 
 
 
