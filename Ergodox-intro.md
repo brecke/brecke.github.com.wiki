@@ -43,6 +43,6 @@ Something else I've found is that it's more comfortable for me to type with plen
 
 ## What would be your dream setup?
 
-Although I like my monitor very much, I'm always envious of those 3 side-by-side monitor setups you see in movies. However, I'm not sure that actually works well in real life, it looks like too much screen real estate for a confessed unitasker such as myself. Speaking of envy, I keep seeing a lot of nice pictures of [Clark Kables](https://clarkkable.com/?product=the-curled-one) so I might eventually get one myself.
+Although I like my monitor very much, I'm always envious of those 3 side-by-side monitor setups you see in movies. However, I'm not sure that actually works well in real life, it looks like too much screen real estate for a confessed unitasker such as myself. Speaking of envy, I keep seeing a lot of nice pictures of [Clark Kables](https://clarkkable.com/?product=the-curled-one) so I might eventually get one myself. Once I have all the cables I want, I'll finally sort them out properly below the desk, I promise!
 
 In what comes to ergonomics, I intend to buy a kneeling chair in the future as it helps me to keep a good posture. Not sure my cats would approve though, as they love sleeping on my lap throughout the day :)
