@@ -29,11 +29,11 @@ I listen to music all day while I work, either from [Soma FM](https://somafm.com
 
 For programming, I either use tmux+nvim on [Alacritty](https://github.com/alacritty/alacritty) or VSCode with vim bindings. I use the [material Gruvbox](https://github.com/gruvbox-material/vim) theme wherever I can because I'm quite obsessed with appearance consistency.
 
-Other apps include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
+Other apps I appreciate include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
 
-My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit in order to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
+My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
 Regarding keycaps, I have the default printed glow ones from Ergodox-ez. Recently I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
 
@@ -45,4 +45,4 @@ Something else I've found is that it's more comfortable for me to type with plen
 
 Although I like my monitor very much, I'm always envious of those 3 side-by-side monitor setups you see in movies. However, I'm not sure that actually works well in real life, it looks like too much screen real estate for a confessed unitasker such as myself. Speaking of envy, I keep seeing a lot of nice pictures of [Clark Kables](https://clarkkable.com/?product=the-curled-one) so I might eventually get one myself.
 
-In what comes to ergonomics, I intend to buy a kneeling chair in the near future as it helps me to keep a good posture. Not sure my cats would approve though, as they love sleeping on my lap throughout the day :)
+In what comes to ergonomics, I intend to buy a kneeling chair in the future as it helps me to keep a good posture. Not sure my cats would approve though, as they love sleeping on my lap throughout the day :)
