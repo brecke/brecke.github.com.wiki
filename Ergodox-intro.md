@@ -17,7 +17,7 @@ Outside of work, I like to read non-fiction books (mostly behavioural economics 
 
 ## What hardware do you use?
 
-I do most of my work on a new-generation Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I type on a black glow Ergodox with an Apple trackpad in between the two halves and a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) on the side. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to that). I seat on a somewhat unremarkable chair which is neither bad nor very good.
+I do most of my work on a maxed-out new-generation Mac Mini on a [furna electric E2 standing desk](https://www.furna.co.uk/products/furna-electric-standing-desk-sit-stand-desk). I type on a black glow Ergodox with a [Logitech MX Ergo mouse](https://www.logitech.com/en-us/product/mx-ergo-wireless-trackball-mouse) and an Apple trackpad in between the two halves. I have tried several vertical mouses and this is by far the best regarding wrist pain (I'm quite sensitive to that). I seat on a somewhat unremarkable chair which is neither bad nor very good.
 
 On the desk, I use a [Fleximount monitor arm](https://www.fleximounts.com/shop/monitor-mounts/d7-serious-gas-spring-desk-mount-for-10-30/) to hold a hefty [34" Dell Curved Ultrawide monitor](https://www.dell.com/en-us/shop/dell-ultrasharp-34-curved-ultrawide-monitor-u3415w/apd/210-adtr/monitors-monitor-accessories), which is great to have up to 4 side-by-side terminal/code panes.
 
@@ -32,8 +32,6 @@ For programming, I either use tmux+nvim on [Alacritty](https://github.com/alacri
 Other apps I appreciate include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 ## What’s your keyboard setup like? Do you use a custom layout or custom keycaps?
-
-
 
 My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
