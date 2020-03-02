@@ -37,16 +37,18 @@ Other apps I appreciate include Tweetbot, Reeder, Divvy, GitUp and Amphetamine.
 
 My keyboard setup is still a work in progress. I have tried to adapt it to my kind of work, namely javascript and vim, but I also do a lot of non-programming work, so I rolled back a bit towards more general use. I type in European Portuguese 50% of the time, so I had to tweak the layout quite a bit to get easy access to accents like ´`~^. I will probably keep making changes since I am a [maximizer](https://www.learning-mind.com/maximizers-and-satisficers-decision-making/) and constantly striving to make things better. I'm currently using QUERTY layout but I keep dreaming of trying out Colemak one day.
 
-Regarding keycaps, I have the default printed glow ones from Ergodox-ez. Recently I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.
+Regarding keycaps, I have the default printed glow ones from Ergodox-ez. ~Recently I have purchased a set of rugged gaming keycaps just to replace the F and the 1/6 keys, as a way to help guide my fingers when needed. They're the grey ones on the picture.~
 
 I'm still using the Cherry Brown key switches, even though I think they're a bit too loud. I've tried [Zilents V2](https://zealpc.net/collections/switches/products/zilents) and loved how silent they are but then I started feeling pain because apparently, their actuation force (62g) is way too high for my hands (I've got long yet thin fingers). If I were to buy another Ergodox I'd probably go for a lighter and smoother linear key switch such as the Cherry silent reds or the Kailh silver ones.
 
 Something else I've found is that it's more comfortable for me to type with plenty of elbow room. I now push the keyboard a bit further towards the screen which forces me to deliberately rest my elbows on the desk. For some reason, this position is less prone to causing pain on the back of my hands.
 
-![IMG_9842](https://user-images.githubusercontent.com/19879/73447059-ddc24900-4355-11ea-863e-f827a03ac2ca.jpg)
-![IMG_9844](https://user-images.githubusercontent.com/19879/73447061-ddc24900-4355-11ea-887d-ff31e4af61dd.jpg)
 
-
+![IMG_9082](https://user-images.githubusercontent.com/19879/75662319-caf9a780-5c66-11ea-9820-dbe007f53933.jpg)
+![IMG_9084](https://user-images.githubusercontent.com/19879/75662329-cfbe5b80-5c66-11ea-9f12-418c7069c6a0.jpg)
+![IMG_9088](https://user-images.githubusercontent.com/19879/75662336-d0ef8880-5c66-11ea-8c2e-343bde45dd91.jpg)
+![IMG_9092](https://user-images.githubusercontent.com/19879/75662341-d220b580-5c66-11ea-812e-ef14b80c6002.jpg)
+![IMG_9093](https://user-images.githubusercontent.com/19879/75662349-d51ba600-5c66-11ea-8e04-7adc6a91b1de.jpg)
 
 
 ## What would be your dream setup?
